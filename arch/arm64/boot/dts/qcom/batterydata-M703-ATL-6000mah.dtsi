@@ -54,7 +54,7 @@ qcom,m703-atl-6000mah {
 
 	qcom,fcc2-temp-lut {
 		qcom,lut-col-legend = <(-5) 0 5 15 25 35>;
-		qcom,lut-data = <5881 5936 5953 5955 5958 5955>;
+		qcom,lut-data = <6000 6100 6200 6300 6400 6500>;
 	};
 
 	qcom,pc-temp-v1-lut {
