@@ -1792,7 +1792,7 @@
 				msm_cdsp_rm: qcom,msm_cdsp_rm {
 					compatible = "qcom,msm-cdsp-rm";
 					qcom,qos-latency-us = <30>;
-					qcom,qos-maxhold-ms = <30>;
+					qcom,qos-maxhold-ms = <15>;
 					qcom,compute-cx-limit-en;
 					qcom,compute-priority-mode = <2>;
 					#cooling-cells = <2>;
@@ -2139,7 +2139,7 @@
 		/* PM QoS */
 		qcom,pm-qos-irq-type = "affine_irq";
 		qcom,pm-qos-irq-latency = <50 50>;
-		qcom,pm-qos-cpu-groups = <0x3f 0xc0>;
+		qcom,pm-qos-cpu-groups = <0x50 0x50>;
 		qcom,pm-qos-cmdq-latency-us = <50 50>, <50 50>;
 		qcom,pm-qos-legacy-latency-us = <50 50>, <50 50>;
 
@@ -2211,7 +2211,7 @@
 		/* PM QoS */
 		qcom,pm-qos-irq-type = "affine_irq";
 		qcom,pm-qos-irq-latency = <50 50>;
-		qcom,pm-qos-cpu-groups = <0x3f 0xc0>;
+		qcom,pm-qos-cpu-groups = <0x50 0x50>;
 		qcom,pm-qos-legacy-latency-us = <50 50>, <50 50>;
 
 		clocks = <&clock_gcc GCC_SDCC2_AHB_CLK>,
@@ -2376,7 +2376,7 @@
 		"MAX";
 
 		/* PM QoS */
-		qcom,pm-qos-cpu-groups = <0x3f 0xc0>;
+		qcom,pm-qos-cpu-groups = <0x50 0x50>;
 		qcom,pm-qos-cpu-group-latency-us = <50 50>;
 		qcom,pm-qos-default-cpu = <0>;
 
