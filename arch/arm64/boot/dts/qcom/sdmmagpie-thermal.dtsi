@@ -1733,18 +1733,18 @@
 		wake-capable-sensor;
 		trips {
 			batt_trip0: batt-trip0 {
-				temperature = <10000>;
-				hysteresis = <10000>;
+				temperature = <50000>;
+				hysteresis = <5000>;
 				type = "passive";
 			};
 			batt_trip1: batt-trip1 {
-				temperature = <15000>;
-				hysteresis = <8000>;
+				temperature = <53000>;
+				hysteresis = <4000>;
 				type = "passive";
 			};
 			batt_trip2: batt-trip2 {
-				temperature = <20000>;
-				hysteresis = <6000>;
+				temperature = <55000>;
+				hysteresis = <3000>;
 				type = "passive";
 			};
 			modem_trip0: modem-trip0 {
@@ -1753,7 +1753,7 @@
 				type = "passive";
 			};
 			batt_trip3: batt-trip3 {
-				temperature = <25000>;
+				temperature = <58000>;
 				hysteresis = <2000>;
 				type = "passive";
 			};
@@ -1768,8 +1768,8 @@
 				type = "passive";
 			};
 			batt_trip4: batt-trip4 {
-				temperature = <30000>;
-				hysteresis = <0>;
+				temperature = <61000>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 			skin_gpu_trip: skin-gpu-trip {
